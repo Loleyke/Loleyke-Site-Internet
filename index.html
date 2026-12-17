@@ -6,7 +6,8 @@
 <script>
 function applyTheme(name) {
   const root = document.documentElement;
-  root.dataset.theme = ['braise','givre'].includes(name) ? name : 'obsidienne';
+  if (name === 'givre') name = 'beige';
+  root.dataset.theme = ['braise','beige'].includes(name) ? name : 'obsidienne';
   document.querySelector('meta[name="theme-color"]').content =
     getComputedStyle(root).getPropertyValue('--bg').trim();
 }
@@ -217,7 +218,26 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
 #gearTooltipPortal .jet-line{color:var(--ink)}
 
 :root[data-theme="braise"]{--bg:#1e1212;--panel:#301e1c;--ink:#fff6ea;--muted:#dfbdb3;--line:#644039;--button:#ab4226;--accent:#ff966c;--price:#ffd189}
-:root[data-theme="givre"]{--bg:#eaf1fa;--panel:#fff;--ink:#142941;--muted:#495f77;--line:#c4d4e5;--button:#205eaa;--accent:#20579d;--price:#075b73;--wash:color-mix(in srgb,var(--panel),var(--accent) 7%);color-scheme:light}
+:root[data-theme="beige"]{
+  --bg:#d6d0ae;--panel:#e7e1c4;--wash:#dcd5b5;--line:#a49a79;
+  --ink:#393326;--muted:#554d3c;--price:#493b24;--accent:#853500;
+  --button:#ff8a21;--brown:#514a3c;color-scheme:light
+}
+[data-theme="beige"] body{background:var(--bg)}
+[data-theme="beige"] .search{background:#fffcf0}
+[data-theme="beige"] :is(.rank,.level-badge,.preview-stat,.gear-card .badge){
+  background:var(--brown);border-color:var(--brown);color:#fffdf2;box-shadow:none
+}
+[data-theme="beige"] :is(.nav a.active,.detail-btn,.gear-arrow,.useful-card b){
+  background:var(--button);color:#372309;border-color:#ad500b;box-shadow:inset 0 1px #ffcd84
+}
+[data-theme="beige"] :is(.nav a,.detail-btn,.guide-btn,.gear-arrow):is(:hover,:focus-visible){
+  background:var(--brown);color:white;border-color:var(--brown)
+}
+[data-theme="beige"] .gear-preview{background:#c2bb9c;border-color:#91876c}
+[data-theme="beige"] :is(.preview-slot,.preview-bottom span){
+  background:var(--wash);border-color:#887f64;box-shadow:inset 0 0 0 1px #f4eed6
+}
 .theme-picker{display:flex;position:relative;align-items:center;flex:none}
 .theme-picker::before{content:"";position:absolute;left:13px;width:14px;height:14px;border:1px solid var(--muted);border-radius:50%;background:linear-gradient(135deg,var(--button) 50%,var(--accent) 50%);pointer-events:none}
 .theme-picker::after{content:"";position:absolute;right:14px;width:6px;height:6px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
@@ -236,7 +256,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
   <select id="theme" aria-label="Thème du site">
     <option value="obsidienne">Obsidienne</option>
     <option value="braise">Braise</option>
-    <option value="givre">Givre · clair</option>
+    <option value="beige">Beige · rétro</option>
   </select>
 </label>
 </header>
