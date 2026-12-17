@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="58 14 114 114">
+  <radialGradient id="gold" cx="39%" cy="40%" r="62%">
+    <stop stop-color="#ffce6a"/>
+    <stop offset="1" stop-color="#ffa313"/>
+  </radialGradient>
+  <path d="M114 18 131 52 169 57 142 84 148 121 114 104 81 122 87 84 60 58 98 52Z" fill="url(#gold)" stroke="#995208" stroke-linejoin="round"/>
+</svg>
