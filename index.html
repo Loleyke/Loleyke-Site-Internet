@@ -224,6 +224,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
   --button:#ff8a21;--brown:#514a3c;color-scheme:light
 }
 [data-theme="beige"] body{background:var(--bg)}
+[data-theme="beige"] .server-card .dot{background:var(--button);box-shadow:0 0 9px var(--button)}
 [data-theme="beige"] .search{background:#fffcf0}
 [data-theme="beige"] :is(.rank,.level-badge,.preview-stat,.gear-card .badge){
   background:var(--brown);border-color:var(--brown);color:#fffdf2;box-shadow:none
@@ -275,7 +276,7 @@ themePicker.addEventListener('change', () => {
 </script>
 <main class="shell" id="haut"><div class="view" id="farmView">
 
-<section id="farm"><div class="section-head"><div><h2>Tierlist farm</h2><p class="mode-note" id="modeNote">Prix calculés sur un Sadida niveau 180 avec 500 PP, sans exo.</p></div><div class="server-card"><div class="server-top"><i class="dot"></i> Dofus Retro · Monocompte</div><strong>Boune</strong><small id="priceUpdated"><span>Prix mis à jour le</span><strong>06 oct. 2026</strong></small></div></div><div class="filters"><span class="class-fixed"><img class="sadida-head" src="assets/image2.png" alt="">Sadida</span><label class="mode-switch"><span id="modeValue">Non optimisé</span><input id="optiToggle" type="checkbox" aria-label="Afficher le Sadida optimisé"><span class="switch-box"><span class="dofus-orb"><img id="optiDofusIcon" src="assets/items/dofawa.svg" data-no="assets/items/dofawa.svg" data-opti="assets/items/tacheté.svg" alt="Dofawa, non optimisé"></span></span></label><input id="search" class="search" type="search" placeholder="Rechercher une zone, une note…" aria-label="Rechercher"><span class="result-count" id="count"></span></div><div class="farm-list" id="farmList"></div></section></div><section class="view active" id="stuffs"><div class="gear-grid" id="gearGrid"></div></section>
+<section id="farm"><div class="section-head"><div><h2>Tierlist farm</h2><p class="mode-note" id="modeNote">Prix calculés sur un Sadida niveau 180 avec 500 PP, sans exo.</p></div><div class="server-card"><div class="server-top"><i class="dot"></i> Dofus Retro · Monocompte</div><strong>Boune</strong><small id="priceUpdated"><span>Prix mis à jour le</span><strong>18 déc. 2026</strong></small></div></div><div class="filters"><span class="class-fixed"><img class="sadida-head" src="assets/image2.png" alt="">Sadida</span><label class="mode-switch"><span id="modeValue">Non optimisé</span><input id="optiToggle" type="checkbox" aria-label="Afficher le Sadida optimisé"><span class="switch-box"><span class="dofus-orb"><img id="optiDofusIcon" src="assets/items/dofawa.svg" data-no="assets/items/dofawa.svg" data-opti="assets/items/tacheté.svg" alt="Dofawa, non optimisé"></span></span></label><input id="search" class="search" type="search" placeholder="Rechercher une zone, une note…" aria-label="Rechercher"><span class="result-count" id="count"></span></div><div class="farm-list" id="farmList"></div></section></div><section class="view active" id="stuffs"><div class="gear-grid" id="gearGrid"></div></section>
 <section class="view" id="usefulLinks"><div class="section-head"><div><h2>Liens utiles</h2><p>Accès rapide aux ressources utiles pour ton aventure sur Boune.</p></div></div><div class="useful-grid"><a class="useful-card" href="https://retro.dofusbook.net/" target="_blank" rel="noreferrer"><span class="useful-card-icon useful-icon-book"><img src="assets/dofusbook-logo.png" alt="Logo DofusBook"></span><span class="useful-kicker">Équipement</span><strong>DofusBook</strong><span>Créer et consulter des stuffs.</span><b aria-hidden="true">↗</b></a><a class="useful-card" href="https://www.gofus-retro.com/" target="_blank" rel="noreferrer"><span class="useful-card-icon"><img src="https://solomonk.fr/img/items/23/7.svg" alt="Dofus Ébène"></span><span class="useful-kicker">Outils Dofus Rétro</span><strong>Gofus Retro</strong><span>Calculer le brisage et la rentabilité des runes, items, clés et consommables, ainsi que les quantités de ressources pour tes crafts.</span><b aria-hidden="true">↗</b></a><a class="useful-card" href="https://dofusretropaquets.com/" target="_blank" rel="noreferrer"><span class="useful-card-icon useful-icon-packets"><img src="assets/dofus-retro-paquets.png" alt="Logo Dofus Retro Paquets"></span><span class="useful-kicker">Boune · cartes</span><strong>Dofus Retro Paquets</strong><span>Prix des paquets de cartes et des cartes de boss, mis à jour par le créateur — à prendre avec des pincettes.</span><b aria-hidden="true">↗</b></a></div></section>
 <section class="view" id="faq" aria-labelledby="faq-title">
   <h2 id="faq-title">Questions fréquentes</h2>
@@ -310,25 +311,25 @@ themePicker.addEventListener('change', () => {
 <footer class="footer"><span><b>LOLEYKE</b> · Dofus Retro Boune</span><span>Dofus Retro et ses illustrations appartiennent à Ankama Games.</span></footer></main>
 <script>
 const farms=[
-{c:'Sadida',m:'no',rank:1,name:'Bwork',income:'285 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1700111168',note:'Stacker les parchemins par 100 et fabriquer les clés.',date:'06 oct. 2026'},
-{c:'Sadida',m:'no',rank:2,name:'Forgeron',income:'277 000',level:'114',status:'OK · bottes classe + Xiko',detail:'https://docs.google.com/spreadsheets/d/1lEoWCB8Pa6kIGuh5_Tyt9M2Ova6CFJh2uTBi7wY9vV8/edit?gid=11474966',note:'Vendre brut, aucun craft. Sous le niveau 148 : cape de classe à la place des bottes.',date:'06 oct. 2026'},
-{c:'Sadida',m:'no',rank:3,name:'Abraknyde · salle 2',income:'204 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1540963958',note:'Nécessite d’être Bontarien pour utiliser le prisme.',date:'06 oct. 2026'},
-{c:'Sadida',m:'no',rank:4,name:'Scarafeuille',income:'170 000',level:'199',status:'Sans exo PM',detail:'https://docs.google.com/spreadsheets/d/1lLQmRlQSLnqhNkBIsEhV8jHfXvUS3iTiNBGKiMbitj4/edit?gid=650533539',note:'Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples et poison recommandé.',date:'06 oct. 2026'},
-{c:'Sadida',m:'no',rank:5,name:'Craqueleur',income:'180 000 – 300 000',level:'148',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1779325314',note:'Rentabilité variable selon les bots.',date:'06 oct. 2026'},
-{c:'Sadida',m:'no',rank:6,name:'Meulou',income:'133 000',level:'180',status:'Sans exo PM',detail:'https://docs.google.com/spreadsheets/d/1SkOc77UZaGVFAFoWpi_qsCx-vQfcmxPfFh9XOpMwa5o/edit?gid=478086987',note:'6 PM nécessaires (2 exos PM), 500 PP+, chasseur et Ébène si possible.',date:'06 oct. 2026'},
-{c:'Sadida',m:'opti',rank:1,name:'Scarafeuille',income:'340 000',level:'199',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1lLQmRlQSLnqhNkBIsEhV8jHfXvUS3iTiNBGKiMbitj4/edit?gid=650533539',note:'Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples, poison et dégâts recommandés.',date:'15 août 2026'},
-{c:'Sadida',m:'opti',rank:2,name:'Bwork',income:'335 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1700111168',note:'Stacker les parchemins par 100 et fabriquer les clés.',date:'15 août 2026'},
-{c:'Sadida',m:'opti',rank:3,name:'Meulou',income:'330 000',level:'180',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1SkOc77UZaGVFAFoWpi_qsCx-vQfcmxPfFh9XOpMwa5o/edit?gid=553211517',note:'6 PM nécessaires, 500 PP+, chasseur et Ébène si possible.',date:'15 août 2026'},
-{c:'Sadida',m:'opti',rank:4,name:'Forgeron',income:'321 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1lEoWCB8Pa6kIGuh5_Tyt9M2Ova6CFJh2uTBi7wY9vV8/edit?gid=11474966',note:'Vendre brut, aucun craft. Sous le niveau 148 : cape de classe à la place des bottes.',date:'15 août 2026'},
-{c:'Sadida',m:'opti',rank:5,name:'Abraknyde · salle 2',income:'300 000',level:'114',status:'Difficile',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1540963958',note:'Nécessite d’être Bontarien pour utiliser le prisme.',date:'15 août 2026'},
-{c:'Sadida',m:'opti',rank:6,name:'Craqueleur',income:'180 000 – 300 000',level:'148',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1779325314',note:'Rentabilité variable selon les bots.',date:'15 août 2026'},
+{c:'Sadida',m:'no',rank:1,name:'Craqueleur',income:'254 000',level:'148',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1779325314',note:'Rentabilité variable selon les bots.',date:'17 déc. 2026'},
+{c:'Sadida',m:'no',rank:2,name:'Forgeron',income:'241 000',level:'114',status:'OK · bottes classe + Xiko',detail:'https://docs.google.com/spreadsheets/d/1lEoWCB8Pa6kIGuh5_Tyt9M2Ova6CFJh2uTBi7wY9vV8/edit?gid=11474966',note:'Vendre brut, aucun craft. Sous le niveau 148 : cape de classe à la place des bottes.',date:'17 déc. 2026'},
+{c:'Sadida',m:'no',rank:3,name:'Scarafeuille',income:'214 000',level:'199',status:'Sans exo PM',detail:'https://docs.google.com/spreadsheets/d/1lLQmRlQSLnqhNkBIsEhV8jHfXvUS3iTiNBGKiMbitj4/edit?gid=650533539',note:'Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples et poison recommandé.',date:'17 déc. 2026'},
+{c:'Sadida',m:'no',rank:4,name:'Bwork',income:'194 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1700111168',note:'Stacker les parchemins par 100 et fabriquer les clés.',date:'17 déc. 2026'},
+{c:'Sadida',m:'no',rank:5,name:'Abraknyde · salle 2',income:'153 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1540963958',note:'Nécessite d’être Bontarien pour utiliser le prisme.',date:'06 oct. 2026'},
+{c:'Sadida',m:'no',rank:6,name:'Meulou',income:'117 000',level:'180',status:'Sans exo PM',detail:'https://docs.google.com/spreadsheets/d/1SkOc77UZaGVFAFoWpi_qsCx-vQfcmxPfFh9XOpMwa5o/edit?gid=478086987',note:'6 PM nécessaires (2 exos PM), 500 PP+, chasseur et Ébène si possible.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:1,name:'Scarafeuille',income:'357 000',level:'199',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1lLQmRlQSLnqhNkBIsEhV8jHfXvUS3iTiNBGKiMbitj4/edit?gid=650533539',note:'Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples, poison et dégâts recommandés.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:2,name:'Forgeron',income:'331 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1lEoWCB8Pa6kIGuh5_Tyt9M2Ova6CFJh2uTBi7wY9vV8/edit?gid=11474966',note:'Vendre brut, aucun craft. Sous le niveau 148 : cape de classe à la place des bottes.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:3,name:'Craqueleur',income:'313 000',level:'148',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1779325314',note:'Rentabilité variable selon les bots.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:4,name:'Meulou',income:'293 000',level:'180',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1SkOc77UZaGVFAFoWpi_qsCx-vQfcmxPfFh9XOpMwa5o/edit?gid=553211517',note:'6 PM nécessaires, 500 PP+, chasseur et Ébène si possible.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:5,name:'Bwork',income:'291 000',level:'114',status:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1700111168',note:'Stacker les parchemins par 100 et fabriquer les clés.',date:'17 déc. 2026'},
+{c:'Sadida',m:'opti',rank:6,name:'Abraknyde · salle 2',income:'204 000',level:'114',status:'Difficile',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1540963958',note:'Nécessite d’être Bontarien pour utiliser le prisme.',date:'15 août 2026'},
 {c:'Enutrof',m:'opti',rank:1,name:'Dragodinde',income:'520 000',level:'—',status:'Optimisé : OK',noStatus:'Sans opti : non',detail:'https://docs.google.com/spreadsheets/d/1JWiEWcK1EPAUVD8zJx-fCAC1euOEe0DpFVVAwGLyST0/edit?gid=903988645',note:'Chasseur, tailleur et costumage recommandés.'},
 {c:'Enutrof',m:'opti',rank:2,name:'Donjon Meulou',income:'440 000',level:'—',status:'Optimisé : OK',noStatus:'Sans opti : possible',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1417293599',note:'Az’tech neutre sur le boss. Les métiers de craft augmentent la rentabilité.'},
 {c:'Enutrof',m:'opti',rank:3,name:'Crocodaille',income:'?',level:'—',status:'Optimisé : OK',noStatus:'Sans opti : OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1485546210',note:'Az’tech neutre et chasseur recommandés.'},
 {c:'Enutrof',m:'opti',rank:4,name:'Donjon Gelée',income:'292 000',level:'—',status:'Optimisé : OK',noStatus:'Sans opti : OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1906379553',note:'Dépend du nombre de bots qui prennent les groupes les moins intéressants.'},
 {c:'Enutrof',m:'opti',rank:5,name:'Donjon Blop',income:'250 000',level:'—',status:'Optimisé : moyen',noStatus:'Sans opti : possible',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=798915740',note:'Dépend beaucoup du prix des runes de résistance neutre.'},
 {c:'Enutrof',m:'opti',rank:6,name:'Croc Gland',income:'200 000',level:'—',status:'Optimisé : rapide',noStatus:'Sans opti : rapide',detail:'https://docs.google.com/spreadsheets/d/1JWiEWcK1EPAUVD8zJx-fCAC1euOEe0DpFVVAwGLyST0/edit?gid=1447257830',note:'Forte variation selon le prix des ressources.'},
-{c:'Enutrof',m:'opti',rank:7,name:'Craqueleur',income:'Trop de bots',level:'—',status:'OK',noStatus:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1932667571',note:'Rentabilité réduite par les bots et le temps de lancement des combats.'},
+{c:'Enutrof',m:'opti',rank:7,name:'Craqueleur',income:'271 000 – 407 000',level:'—',status:'OK',noStatus:'OK',detail:'https://docs.google.com/spreadsheets/d/1Itam5zGl1UyjpTws8rMztg3AWISCXxh6jhTH80yPtE0/edit?gid=1932667571',note:'Rentabilité réduite par les bots et le temps de lancement des combats.'},
 {c:'Enutrof',m:'opti',rank:8,name:'Sidimote',income:'?',level:'—',status:'OK',noStatus:'OK',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=902155333',note:'Forgeur d’épée ou bricoleur est un vrai plus.'},
 {c:'Enutrof',m:'opti',rank:9,name:'Chafer',income:'?',level:'—',status:'OK',noStatus:'Moyen',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1859541817',note:'Dépend du prix des runes pièges.'},
 {c:'Enutrof',m:'opti',rank:10,name:'Abraknyde · salle 2',income:'?',level:'—',status:'Très rapide',noStatus:'Très rapide',detail:'https://docs.google.com/spreadsheets/d/1m4kOub38RDhrxntObpPArspilufkE6BP4bJ4_A_Nci8/edit?gid=1269497228',note:'Dépend du prix des bois de Tronknyde.'},
@@ -370,10 +371,16 @@ const itemTheory={
 };
 const priceSheetId='19OX5vXR_oO7cOvSXFMDKPVgcAXazY-VMW2q_ReBKVZc';
 const priceSheetGids={no:'0',opti:'604069629'};
-const priceDateCacheKey='loleyke-price-dates-v1';
-const fallbackPriceDates={no:'06 oct. 2026',opti:'07 déc. 2026'};
-const priceDates=(()=>{try{const cached=JSON.parse(localStorage.getItem(priceDateCacheKey)||'{}');const valid=value=>typeof value==='string'&&/^\d{2} [\p{L}.]+ \d{4}$/u.test(value);return{no:valid(cached.no)?cached.no:fallbackPriceDates.no,opti:valid(cached.opti)?cached.opti:fallbackPriceDates.opti};}catch{return{...fallbackPriceDates};}})();
-function formatPriceSheetDate(cell){
+const priceDateCacheKey='loleyke-price-dates-v2';
+const publishedPrices=20261218;
+const priceDates={no:publishedPrices,opti:publishedPrices};
+try{
+  const cached=JSON.parse(localStorage.getItem(priceDateCacheKey)||'{}');
+  for(const mode of Object.keys(priceDates)){
+    if(Number.isInteger(cached[mode])&&cached[mode]>publishedPrices&&cached[mode]<=99991231)priceDates[mode]=cached[mode];
+  }
+}catch{}
+function parsePriceSheetDate(cell){
   const raw=cell?.v;
   const gviz=String(raw??'').match(/^Date\((\d+),(\d+),(\d+)/);
   let day,month,year;
@@ -384,14 +391,19 @@ function formatPriceSheetDate(cell){
     if(!dmy)return null;
     day=Number(dmy[1]);month=Number(dmy[2]);year=Number(dmy[3]);
   }
-  if(!day||month<1||month>12||!year)return null;
-  return new Intl.DateTimeFormat('fr-FR',{day:'2-digit',month:'short',year:'numeric'}).format(new Date(year,month-1,day)).replace(/\u00a0/g,' ');
+  const parsed=new Date(year,month-1,day);
+  if(parsed.getFullYear()!==year||parsed.getMonth()!==month-1||parsed.getDate()!==day)return null;
+  return year*10000+month*100+day;
+}
+function displayPriceDate(key){
+  const date=new Date(Math.floor(key/10000),Math.floor(key/100)%100-1,key%100);
+  return new Intl.DateTimeFormat('fr-FR',{day:'2-digit',month:'short',year:'numeric'}).format(date);
 }
 function renderPriceUpdated(){
   const mode=document.querySelector('#optiToggle').checked?'opti':'no';
   const output=document.querySelector('#priceUpdated');
   const strong=document.createElement('strong');
-  strong.textContent=priceDates[mode]||'Date indisponible';
+  strong.textContent=displayPriceDate(priceDates[mode]);
   output.replaceChildren(document.createTextNode('Prix mis à jour le '),strong);
 }
 function fetchPriceDate(mode){
@@ -401,8 +413,8 @@ function fetchPriceDate(mode){
   const timeout=window.setTimeout(cleanup,12000);
   window[callback]=(response)=>{
     window.clearTimeout(timeout);
-    const date=formatPriceSheetDate(response?.table?.rows?.[0]?.c?.[0]);
-    if(date){priceDates[mode]=date;try{localStorage.setItem(priceDateCacheKey,JSON.stringify(priceDates));}catch{}renderPriceUpdated();}
+    const date=parsePriceSheetDate(response?.table?.rows?.[0]?.c?.[0]);
+    if(date>priceDates[mode]){priceDates[mode]=date;try{localStorage.setItem(priceDateCacheKey,JSON.stringify(priceDates));}catch{}renderPriceUpdated();}
     cleanup();
   };
   script.onerror=()=>{window.clearTimeout(timeout);cleanup();};
