@@ -1,7 +1,7 @@
 (()=>{
 const dict={
 "Prix calculés sur un Sadida niveau 180 avec 500 PP, sans exo.":["Prices calculated for a level 180 Sadida with 500 PP and no exos.","Precios calculados para un Sadida de nivel 180 con 500 PP y sin exos."],
-"Prix calculés sur un Sadida avec Dofus Ocre, Ébène, Tacheté, Pourpre et Turquoise, 2 exos PM et 1 exo PA.":["Prices calculated for a Sadida with Ochre, Ebony, Spotted, Crimson and Turquoise Dofus, two MP exos and one AP exo.","Precios calculados para un Sadida con Dofus Ocre, Ébano, Manchado, Púrpura y Turquesa, dos exos de PM y uno de PA."],
+"Prix calculés sur un Sadida avec Dofus Ocre, Ébène, Tacheté, Pourpre et Turquoise, 2 exos PM et 1 exo PA.":["Prices calculated for a Sadida with Ochre, Ebony, Spotted, Crimson and Turquoise Dofus, two MP exos and one AP exo.","Precios calculados para un Sadida con Dofus Ocre, Ébano, Salpicado, Púrpura y Turquesa, dos exos de PM y uno de PA."],
 "Masque Vaudou":["Voodoo Mask","Máscara Bodú"],
 "Dofus Ébène":["Ebony Dofus","Dofus Ébano"],
 "Kralamansion":["Kralomansion","Kralamansion"],
