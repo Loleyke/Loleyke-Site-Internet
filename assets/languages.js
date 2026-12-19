@@ -122,6 +122,31 @@ function translate(root=document.body){
      if(line.textContent!==stat)line.textContent=stat;
    });
  });
+ const attributeTranslations={
+  'Ouvrir le stuff sur DofusBook':['Open the build on DofusBook','Abrir el equipamiento en DofusBook'],
+  'Ouvrir le tableur de détail':['Open the detailed spreadsheet','Abrir la hoja de cálculo detallada'],
+  'Ouvrir le guide vidéo':['Open the video guide','Abrir la guía en vídeo']
+ };
+ document.querySelectorAll('[title],[aria-label]').forEach(element=>{
+  for(const attr of ['title','aria-label']){
+   const key='original'+(attr==='title'?'Title':'Aria');
+   const value=element.getAttribute(attr);if(!value)continue;
+   if(!element.dataset[key])element.dataset[key]=value;
+   const source=element.dataset[key],translation=attributeTranslations[source];
+   if(translation)element.setAttribute(attr,lang==='fr'?source:translation[lang==='en'?0:1]);
+   else if(/^Ouvrir .+ sur DofusBook$/.test(source)){
+    const label=source.slice(7,-14).replace(/^Niveau /,lang==='en'?'Level ':lang==='es'?'Nivel ':'Niveau ');
+    element.setAttribute(attr,lang==='fr'?source:(lang==='en'?'Open '+label+' on DofusBook':'Abrir '+label+' en DofusBook'));
+   }
+  }
+ });
+ document.querySelectorAll('.preview-slot:not(.filled)').forEach(slot=>{
+   if(!slot.dataset.originalSlot)slot.dataset.originalSlot=slot.dataset.slot;
+   const names={'Bouclier':['Shield','Escudo'],'Arme':['Weapon','Arma'],'Anneau':['Ring','Anillo'],'Ceinture':['Belt','Cinturón'],'Bottes':['Boots','Botas'],'Coiffe':['Headgear','Sombrero'],'Amulette':['Amulet','Amuleto'],'Cape':['Cloak','Capa'],'Familier':['Pet','Mascota']};
+   const original=slot.dataset.originalSlot;
+   const label=lang==='fr'?original:(names[original]?.[lang==='en'?0:1]||original);
+   slot.dataset.slot=label;slot.setAttribute('aria-label',label);
+ });
  document.querySelectorAll('a[href*="d-bk.net/"]').forEach(a=>{
   const original=a.dataset.originalBuildUrl||a.getAttribute('href');
   a.dataset.originalBuildUrl=original;
