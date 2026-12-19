@@ -25,6 +25,7 @@ const dict={
 "Version budget du stuff full sous-bois avec 5 PM. Remplacer le Xiko quand tu as le Vaudou PM.":["Budget version of the full Undergrowth build with 5 MP. Replace the Hammer O'In once you have an MP Voodoo Mask.","Versión económica del equipamiento completo de sotobosque con 5 PM. Sustituye el Martillo Xiko cuando tengas la Máscara Bodú con exo PM."],
 "Stuff de farm final, ne faites pas attention aux dofus.":["Final farming build. Please ignore the Dofus shown.","Equipamiento final de farmeo. No prestes atención a los Dofus mostrados."],
 "Stuff joué actuellement sur ma Sadida. Version 10/6 : 520 PP et 104 DO pour maximiser la PP.":["My current Sadida build. 10 AP / 6 MP, 520 PP and 104 damage to maximize prospecting.","Equipamiento actual de mi Sadida. 10 PA / 6 PM, 520 PP y 104 daños para maximizar la prospección."],
+"FAQ":["FAQ","Preguntas"],
 "Liens utiles":["Useful links","Enlaces útiles"],
 "Stuffs":["Builds","Equipamientos"],
 "Tierlist farm":["Farming tier list","Clasificación de farmeo"],
