@@ -257,6 +257,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
 @media(max-width:1060px){.topbar{flex-wrap:wrap;height:auto;gap:12px;padding-block:12px}.theme-picker{margin-left:auto}.theme-picker select{height:44px}.nav{order:1;width:100%;flex-wrap:wrap}}
 @media(max-width:440px){.brand small{display:none}.theme-picker select{font-size:14px}}
 @media(max-width:345px){.topbar{gap:6px}.brand{gap:6px;font-size:15px}.theme-picker select{padding-left:10px}.theme-picker::before{display:none}}
+.language-picker select{height:50px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);padding:0 12px;font:600 15px DM Sans,sans-serif;cursor:pointer}@media(max-width:1060px){.language-picker select{height:44px}}
 </style>
 <script>applyTheme(savedTheme());</script>
 </head>
@@ -269,6 +270,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
     <option value="beige">Beige · rétro</option>
   </select>
 </label>
+<label class="language-picker"><span class="sr-only">Langue</span><select id="language" aria-label="Langue"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="es">🇪🇸 Español</option></select></label>
 </header>
 <script>
 const themePicker = document.getElementById('theme');
@@ -501,7 +503,8 @@ function refreshTwitchLive(){const wrap=document.querySelector('.twitch-status')
   addEventListener('scroll',place,true);
   addEventListener('resize',place);
 })();
-</script></body></html>
+</script><script src="assets/languages.js"></script>
+</body></html>
 
 
 
