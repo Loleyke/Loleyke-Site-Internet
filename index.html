@@ -257,7 +257,11 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
 @media(max-width:1060px){.topbar{flex-wrap:wrap;height:auto;gap:12px;padding-block:12px}.theme-picker{margin-left:auto}.theme-picker select{height:44px}.nav{order:1;width:100%;flex-wrap:wrap}}
 @media(max-width:440px){.brand small{display:none}.theme-picker select{font-size:14px}}
 @media(max-width:345px){.topbar{gap:6px}.brand{gap:6px;font-size:15px}.theme-picker select{padding-left:10px}.theme-picker::before{display:none}}
-.language-picker{display:flex;align-items:center;gap:3px;flex:none}.language-picker button{display:grid;place-items:center;width:34px;height:40px;padding:0;border:1px solid transparent;border-radius:9px;background:transparent;font-size:21px;cursor:pointer}.language-picker button:hover,.language-picker button[aria-pressed="true"]{border-color:var(--accent);background:var(--panel)}
+.language-picker{display:flex;align-items:center;gap:3px;flex:none}
+.language-picker button{display:grid;place-items:center;width:34px;height:40px;padding:0;border:1px solid transparent;border-radius:9px;background:transparent;cursor:pointer}
+.language-picker button svg{width:24px;height:16px;display:block;border-radius:2px;box-shadow:0 0 0 1px #0002}
+.language-picker button:hover,.language-picker button[aria-pressed="true"]{border-color:var(--accent);background:var(--panel)}
+
 </style>
 <script>applyTheme(savedTheme());</script>
 </head>
@@ -270,7 +274,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 87% 0,var(--wash),tr
     <option value="beige">Beige · rétro</option>
   </select>
 </label>
-<div class="language-picker" role="group" aria-label="Language"><button type="button" data-language="fr" aria-label="Français" title="Français">🇫🇷</button><button type="button" data-language="en" aria-label="English" title="English">🇬🇧</button><button type="button" data-language="es" aria-label="Español" title="Español">🇪🇸</button></div>
+<div class="language-picker" role="group" aria-label="Language"><button type="button" data-language="fr" aria-label="Français" title="Français"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#002395" d="M0 0h10v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/><path fill="#ed2939" d="M20 0h10v20H20z"/></svg></button><button type="button" data-language="en" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="12" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="7" d="M30 0v40M0 20h60"/></svg></button><button type="button" data-language="es" aria-label="Español" title="Español"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg></button></div>
 </header>
 <script>
 const themePicker = document.getElementById('theme');

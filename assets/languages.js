@@ -47,7 +47,7 @@ const dict={
 "Questions fréquentes":["Frequently asked questions","Preguntas frecuentes"],
 "Quel ordre de priorité sur les items pour mon sadida ?":["What item priority should I follow for my Sadida?","¿Qué prioridad de objetos debo seguir para mi Sadida?"],
 "Un jet à 9 dommages suffit pour commencer. Si ton budget le permet, vise un jet plus élevé.":["A 9-damage roll is enough to start. Aim higher if your budget allows.","Para empezar basta con 9 daños. Si tienes más kamas, busca una tirada mejor."],
-"Uniquement si tu farmes le Meulou.":["Only if you farm Moowolf.","Solo si farmeas al Meulou."],
+"Uniquement si tu farmes le Meulou.":["Only if you farm Moowolf.","Solo si farmeas al Maxilubo."],
 "7 à 9 % dommages finaux.":["7–9% final damage.","Del 7 al 9 % de daños finales."],
 "Pas de Cape du Minotot PA":["No AP Minotot Cloak","Sin exo PA en la Capa del Minotot"],
 "Le Sadida n’a pas besoin de PA supplémentaires. Privilégie les 6 PM, la prospection et les dommages fixes.":["Sadida does not need extra AP. Prioritize 6 MP, prospecting and flat damage.","El Sadida no necesita PA adicionales. Prioriza 6 PM, prospección y daños fijos."],
@@ -61,13 +61,13 @@ const dict={
 "Je trouve personnellement que le Cra est inférieur au Sadida sur monocompte pour du farming pur,":["Personally, I think Cra is weaker than Sadida for pure farming on a single-account server.","Personalmente, creo que el Ocra es inferior al Sadida para farmear en un servidor monocuenta."],
 "la classe est bien sur serveur multicompte car son manque de prospection peut être compensé par des Enutrofs qui vont s'occuper de la partie drop, et le crâ du DPS,":["The class works well on multi-account servers because Enutrofs can make up for its lack of prospecting and handle drops while the Cra deals damage.","La clase funciona bien en multicuenta porque los Anutrofs compensan su falta de prospección y se ocupan del botín mientras el Ocra hace daño."],
 "sur monocompte les classes doivent être beaucoup plus polyvalente et le sadida permet d'avoir un bon équilibre entre vitesse de clear, prospection et tranquilité sur le farm":["On single-account servers classes need more versatility. Sadida balances clear speed, prospecting and relaxed farming.","En monocuenta las clases deben ser más versátiles. El Sadida equilibra velocidad, prospección y comodidad al farmear."],
-"Quel stuff minimum pour farm le Meulou ?":["What is the minimum build for farming Meulou?","¿Qué equipamiento mínimo necesito para farmear al Meulou?"],
+"Quel stuff minimum pour farm le Meulou ?":["What is the minimum build for farming Moowolf?","¿Qué equipamiento mínimo necesito para farmear al Maxilubo?"],
 "Je conseille minimum d'avoir 2 exos PM et d'avoir un Dofus Ébène au grand minimum. Si vous n'avez pas ces items, vous allez être trop lents et d'autres spots seront beaucoup plus intéressants.":["I recommend at least two MP exos and an Ebony Dofus. Without them you will be too slow and other spots will be more worthwhile.","Recomiendo al menos dos exos de PM y un Dofus Ébano. Sin ellos serás demasiado lento y otros lugares serán más rentables."],
 "Rentabilité variable selon les bots ou le temps de lancer les combats si beaucoup de joueurs":["Profit varies with bots and the time needed to start fights when the dungeon is crowded.","La rentabilidad varía según los bots y la espera para iniciar combates cuando hay muchos jugadores en la mazmorra."],
 "Vendre brut, aucun craft. Sous le niveau 148 : cape de classe à la place des bottes.":["Sell resources as they are. Below level 148, use the class cloak instead of the boots.","Vende los recursos sin fabricar. Antes del nivel 148, usa la capa de clase en lugar de las botas."],
 "Stacker les parchemins par 100 et fabriquer les clés.":["Stack scrolls in batches of 100 and craft Bworker keys.","Reúne pergaminos en lotes de 100 y fabrica las llaves."],
-"Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples et poison recommandé.":["Need Hunter, 5 MP and 500 PP, need 10 AP for Manifold Bramble and poisons on the same turn","Necesitas Cazador, 5 PM y 500 PP, necesitas 10 PA para usar Zarzas Múltiples y venenos en el mismo turno"],
-"Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples, poison et dégâts recommandés.":["Need Hunter, 5 MP and 500 PP, need 10 AP for Manifold Bramble and poisons on the same turn","Necesitas Cazador, 5 PM y 500 PP, necesitas 10 PA para usar Zarzas Múltiples y venenos en el mismo turno"],
+"Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples et poison recommandé.":["Need Hunter, 5 MP and 500 PP, need 10 AP for Manifold Bramble and poisons on the same turn","Necesitas Cazador, 5 PM y 500 PP, necesitas 10 PA para usar Zarzas Múltiples y venenos en el mismo turno."],
+"Chasseur, 5 PM, 500 PP, 10 PA pour les groupes multiples, poison et dégâts recommandés.":["Need Hunter, 5 MP and 500 PP, need 10 AP for Manifold Bramble and poisons on the same turn","Necesitas Cazador, 5 PM y 500 PP, necesitas 10 PA para usar Zarzas Múltiples y venenos en el mismo turno."],
 "Nécessite d’être Bontarien pour utiliser le prisme.":["Requires Bonta alignment to use the prism.","Requiere alineamiento bontariano para usar el prisma."],
 "6 PM nécessaires (2 exos PM), 500 PP+, chasseur et Ébène si possible.":["Requires 6 MP (2 MP exos), 500+ PP, Hunter and an Ebony Dofus if possible.","Necesitas 6 PM (2 exos de PM), 500+ PP, Cazador y un Dofus Ébano si es posible."],
 "6 PM nécessaires, 500 PP+, chasseur et Ébène si possible.":["Requires 6 MP, 500+ PP, Hunter and an Ebony Dofus if possible.","Necesitas 6 PM, 500+ PP, Cazador y un Dofus Ébano si es posible."]
@@ -102,7 +102,7 @@ function translate(root=document.body){
      if(!line.dataset.originalStat)line.dataset.originalStat=line.textContent;
      let stat=line.dataset.originalStat;
      if(lang!=='fr'){
-       stat=stat.replace(/^Renvoi\s+(.+?)\s+dommages$/i,(_,amount)=>(lang==='en'?'Reflects ':'Refleja ')+amount+(lang==='en'?' Damage':' daños'));
+       stat=stat.replace(/^Renvoi\s+(.+?)\s+dommages$/i,(_,amount)=>(lang==='en'?'Reflects ':'Reenvío ')+amount+(lang==='en'?' Damage':' daños'));
        const terms=[
        [/Rés\. Neutre/gi,['Neutral Res.','Res. neutral']],[/Rés\. Terre/gi,['Earth Res.','Res. tierra']],
        [/Rés\. Feu/gi,['Fire Res.','Res. fuego']],[/Rés\. Eau/gi,['Water Res.','Res. agua']],
